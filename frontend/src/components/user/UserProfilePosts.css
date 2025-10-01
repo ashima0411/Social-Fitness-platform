@@ -1,0 +1,98 @@
+/* UserProfilePosts.css */
+
+.user-profile-posts-container {
+    margin-top: 25px;
+    margin-right: 20px;
+    padding: 0 15px;
+
+}
+
+.user-profile-post-card {
+    margin-bottom: 50px;
+    margin-right: 10px;
+    border-radius: 12px;
+    box-shadow: #ffffff;
+    background: linear-gradient(135deg, #ff6b6b, #556270);
+    height: 900px;
+    padding: 20px;
+}
+
+.user-profile-post-body {
+    padding: 0;
+}
+
+.user-profile-post-image {
+    width: 100%;
+    height: 200px;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+
+.user-profile-post-title {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.user-profile-post-description {
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+
+.user-profile-post-content {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+
+.user-profile-like-button {
+    margin-right: 10px;
+    background-color: 	#000000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.user-profile-like-button:hover {
+    background-color:#000000;
+}
+
+
+.user-profile-comments-dropdown {
+    margin-right: 10px;
+    background-color: maroon;
+}
+
+
+.user-profile-comment-input-group {
+    margin-top: 25px;
+}
+
+
+.user-profile-comment-input {
+    flex: 1;
+    margin-right: 10px;
+}
+
+
+.user-profile-comment-button {
+    margin-left: 10px;
+    background-color:#000000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.user-profile-comment-button:hover {
+    background-color: #000000;
+}

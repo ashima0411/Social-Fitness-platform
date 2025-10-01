@@ -1,0 +1,115 @@
+/* Container holding all posts */
+.post-container {
+    margin-top: 25px;
+    border: 1px solid #cf1111;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: linear-gradient(135deg, #ff6b6b, #556270);
+    color: #fff;
+}
+
+.post-card {
+    height: auto;
+    margin: 0 auto;
+    background-color: linear-gradient(135deg, #ff6b6b, #556270);
+    border: 1px solid #d1d1d1;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.post-user-info {
+    display: flex;
+    align-items: center;
+}
+
+.profile-image {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+.post-content {
+    width: 100%;
+    height: auto;
+    margin-top: 15px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.comment-input {
+    margin-top: 25px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.comment-button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: maroon;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.comment-button:hover {
+    background-color: maroon;
+}
+
+.comment-button {
+    margin-top: 10px;
+    background-color: maroon;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.comments-button:hover {
+    text-decoration: underline;
+}
+
+.comments-modal {
+    margin-top: 50px;
+}
+
+.comments-modal-title {
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.comments-modal {
+    margin-top: 50px;
+    max-width: 100%;
+}
+
+.comments-modal-title {
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.comments-modal-content {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.comments-modal-header {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.comments-modal-body {
+    padding-top: 0;
+}
+
+.comments-modal-footer {
+    border-top: none;
+    padding-top: 20px;
+}
